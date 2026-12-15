@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/mekongshort-demo/app/icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B0C10" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/mekongshort-demo/app/icon-192.png" />
+    <title>MekongShort</title>
+    <meta name="description" content="MekongShort: short drama theater for Thailand and Laos. Watch, unlock and enjoy." />
+    <!-- 分享卡片（微信、LINE、Facebook 等读取） -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MekongShort" />
+    <meta property="og:title" content="MekongShort" />
+    <meta property="og:description" content="Short drama theater for Thailand and Laos. Watch, unlock and enjoy." />
+    <meta property="og:url" content="https://dayou555.github.io/mekongshort-demo/app/" />
+    <meta property="og:image" content="https://dayou555.github.io/mekongshort-demo/app/share.jpg" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="MekongShort" />
+    <meta name="twitter:image" content="https://dayou555.github.io/mekongshort-demo/app/share.jpg" />
+    <!-- 从 404.html 跳回来时，把地址栏还原成用户原本打开的页面（必须赶在 App 启动前） -->
+    <script>
+      ;(function () {
+        var m = /[?&]__p=([^&]*)/.exec(location.search)
+        if (!m) return
+        try {
+          history.replaceState(null, '', '/mekongshort-demo/app/' + decodeURIComponent(m[1]).replace(/^\//, ''))
+        } catch (e) {}
+      })()
+    </script>
+    <script type="module" crossorigin src="/mekongshort-demo/app/assets/index-BdvXRrIG.js"></script>
+    <link rel="stylesheet" crossorigin href="/mekongshort-demo/app/assets/index-CAffFSSW.css">
+  <link rel="manifest" href="/mekongshort-demo/app/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/mekongshort-demo/app/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

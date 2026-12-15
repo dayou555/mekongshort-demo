@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>MekongShort</title>
+    <style>
+      html, body { height: 100%; margin: 0; background: #0b0c10; color: #f4f4f6;
+        font: 15px/1.6 -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', Roboto, sans-serif; }
+      body { display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+      h1 { font-size: 44px; margin: 0 0 8px; color: #f3c368; }
+      p { margin: 0 0 20px; color: #a9afc0; }
+      a { color: #f3c368; margin: 0 10px; }
+    </style>
+  </head>
+  <body>
+    <div id="plain" style="display: none">
+      <h1>404</h1>
+      <p>找不到这个页面 · Page not found</p>
+      <a href="/mekongshort-demo/">/mekongshort-demo/</a>
+      <a href="/mekongshort-demo/app/">App</a>
+    </div>
+    <script>
+      // GitHub Pages 对不存在的路径返回本文件。
+      // 只处理 App 目录下的路径：跳回 App 首页，并把原路径放在 __p 里，App 启动前会还原地址栏。
+      // 其他路径显示普通 404。
+      ;(function () {
+        var base = '/mekongshort-demo/app/'
+        var path = location.pathname
+        if (path.indexOf(base) === 0) {
+          var rest = path.slice(base.length) + location.search + location.hash
+          location.replace(base + '?__p=' + encodeURIComponent(rest))
+        } else {
+          document.getElementById('plain').style.display = 'block'
+        }
+      })()
+    </script>
+  </body>
+</html>
